@@ -1,0 +1,46 @@
+# ============================================================
+# TEMPO-LDM requirements
+# Python >= 3.9, CUDA 11.8 recommended (tested with torch 2.3.0 + cu118)
+# ============================================================
+
+# ---------- Core ----------
+torch==2.3.0
+torchvision==0.18.0
+torchaudio==2.3.0
+numpy==2.0.2
+einops==0.8.1
+
+# ---------- Diffusion / Generative ----------
+diffusers==0.35.1
+transformers==4.49.0
+safetensors==0.5.3
+huggingface-hub==0.35.3
+tokenizers==0.21.1
+PyYAML==6.0.2
+
+# ---------- Medical Imaging / Data ----------
+monai==1.4.0
+monai-generative==0.2.3
+nibabel==5.3.2
+SimpleITK==2.4.1
+batchgenerators==0.25
+scikit-image==0.24.0
+opencv-python==4.12.0.88
+imageio==2.37.0
+tifffile==2024.8.30
+
+# ---------- Training / Metrics ----------
+torchmetrics==1.7.1
+lightning-utilities==0.14.3
+lpips==0.1.4
+scipy==1.13.1
+scikit-learn==1.6.1
+pandas==2.2.3
+matplotlib==3.9.4
+seaborn==0.13.2
+tqdm==4.67.1
+tensorboard==2.19.0
+
+# ---------- Mamba / SSM (CUDA build required) ----------
+mamba-ssm==2.2.2
+causal-conv1d==1.4.0
